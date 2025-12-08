@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   title: 'Agent Starter Pack',
-  description: 'Build Production AI Agents faster using Agent Starter Pack',
+  description: '使用 Agent Starter Pack 更快地建置生產級 AI Agents',
   base: '/agent-starter-pack/',
   head: [
     ['meta', {property: 'og:image', content: '/images/agent_starter_pack_screenshot.png'}],
@@ -59,54 +59,54 @@ export default defineConfig({
 
   themeConfig: {
     nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Guide', link: '/guide/getting-started' },
-      { text: 'Remote Templates', link: '/remote-templates/' },
+      { text: '首頁', link: '/' },
+      { text: '指南', link: '/guide/getting-started' },
+      { text: '遠端範本', link: '/remote-templates/' },
       { text: 'Agents', link: '/agents/overview' },
       { text: 'CLI', link: '/cli' },
-      { text: 'Community', link: '/guide/community-showcase' }
+      { text: '社群', link: '/guide/community-showcase' }
     ],
     sidebar: [
       {
-        text: 'Getting Started',
+        text: '入門',
         items: [
-          { text: 'Quick Start', link: '/guide/getting-started' },
-          { text: 'Why Starter Pack?', link: '/guide/why_starter_pack' },
-          { text: 'Installation', link: '/guide/installation' },
-          { text: 'Video Tutorials', link: '/guide/video-tutorials' }
+          { text: '快速入門', link: '/guide/getting-started' },
+          { text: '為何選擇 Starter Pack？', link: '/guide/why_starter_pack' },
+          { text: '安裝', link: '/guide/installation' },
+          { text: '影片教學', link: '/guide/video-tutorials' }
         ]
       },
       {
-        text: 'Development',
+        text: '開發',
         collapsed: true,
         items: [
-          { text: 'Development Guide', link: '/guide/development-guide' },
-          { text: 'Data Ingestion', link: '/guide/data-ingestion' },
-          { text: 'Deploy UI', link: '/guide/deploy-ui' },
-          { text: 'Troubleshooting', link: '/guide/troubleshooting' }
+          { text: '開發指南', link: '/guide/development-guide' },
+          { text: '資料擷取', link: '/guide/data-ingestion' },
+          { text: '部署 UI', link: '/guide/deploy-ui' },
+          { text: '疑難排解', link: '/guide/troubleshooting' }
         ]
       },
       {
-        text: 'Deployment & Operations',
+        text: '部署與維運',
         collapsed: true,
         items: [
-          { text: 'Deployment', link: '/guide/deployment' },
-          { text: 'Observability', link: '/guide/observability' }
+          { text: '部署', link: '/guide/deployment' },
+          { text: '可觀測性', link: '/guide/observability' }
         ]
       },
       {
-        text: 'Templates',
+        text: '範本',
         collapsed: true,
         items: [
-          { text: 'Agent Templates', link: '/agents/overview' },
-          { text: 'Remote Templates', link: '/remote-templates/' },
-          { text: 'Using Remote Templates', link: '/remote-templates/using-remote-templates' },
-          { text: 'Creating Remote Templates', link: '/remote-templates/creating-remote-templates' },
-          { text: 'Template Config Reference', link: '/guide/template-config-reference' }
+          { text: 'Agent 範本', link: '/agents/overview' },
+          { text: '遠端範本', link: '/remote-templates/' },
+          { text: '使用遠端範本', link: '/remote-templates/using-remote-templates' },
+          { text: '建立遠端範本', link: '/remote-templates/creating-remote-templates' },
+          { text: '範本設定參考', link: '/guide/template-config-reference' }
         ]
       },
       {
-        text: 'CLI Commands',
+        text: 'CLI 指令',
         collapsed: true,
         items: [
           { text: 'create', link: '/cli/create' },
@@ -117,7 +117,7 @@ export default defineConfig({
         ]
       },
       {
-        text: 'Community Showcase',
+        text: '社群展示',
         link: '/guide/community-showcase'
       }
     ],
@@ -132,7 +132,7 @@ export default defineConfig({
     },
 
     footer: {
-      message: 'Released under the Apache 2.0 License.'
+      message: '根據 Apache 2.0 授權發行。'
     }
   }
 })
