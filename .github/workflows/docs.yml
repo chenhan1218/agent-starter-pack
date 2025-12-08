@@ -2,7 +2,7 @@ name: Deploy Docs to GitHub Pages
 
 on:
   push:
-    branches: [ main ]
+    branches: [ zh_TW ]
     paths:
       - 'docs_zh_TW/**'
       - '.github/workflows/docs_zh_TW.yml'
@@ -38,7 +38,7 @@ jobs:
       - name: Build VitePress site
         working-directory: docs_zh_TW
         run: |
-          npm run docs_zh_TW:build
+          npm run docs:build
       
       - name: Setup Pages
         id: pages
