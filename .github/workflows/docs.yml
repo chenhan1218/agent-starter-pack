@@ -4,8 +4,8 @@ on:
   push:
     branches: [ main ]
     paths:
-      - 'docs/**'
-      - '.github/workflows/docs.yml'
+      - 'docs_zh_TW/**'
+      - '.github/workflows/docs_zh_TW.yml'
   workflow_dispatch:
 
 permissions:
@@ -29,16 +29,16 @@ jobs:
         with:
           node-version: 18
           cache: 'npm'
-          cache-dependency-path: docs/package-lock.json
+          cache-dependency-path: docs_zh_TW/package-lock.json
 
       - name: Install dependencies
-        working-directory: docs
+        working-directory: docs_zh_TW
         run: npm ci
       
       - name: Build VitePress site
-        working-directory: docs
+        working-directory: docs_zh_TW
         run: |
-          npm run docs:build
+          npm run docs_zh_TW:build
       
       - name: Setup Pages
         id: pages
@@ -47,7 +47,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: docs/.vitepress/dist
+          path: docs_zh_TW/.vitepress/dist
 
   deploy:
     environment:
