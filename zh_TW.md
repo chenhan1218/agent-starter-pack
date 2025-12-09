@@ -9,3 +9,8 @@
    - 例如：如果原檔是 docs/api/intro.md，請存為 docs_zh_TW/api/intro.md。
 
 請先列出你找到了哪些檔案，然後開始逐一處理。
+
+
+``````
+
+請你將 docs_zh_TW/.vitepress/config.js 裡的 text: 翻譯為繁體中文
